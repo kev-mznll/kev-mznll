@@ -19,8 +19,9 @@ Estudiante de Actuaría interesado en conectar las matemáticas, la estadística
 -  Artificial Intelligence & Machine Learning
 
 ### 🛠️ Technologies & Tools | Tecnologías y herramientas
-
-\<p>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=flat-square\&logo=microsoftexcel\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" /> \</p>
+- Python
+- SQL
+- Excel
 
 ### Currently Learning | Aprendiendo actualmente
 
@@ -29,10 +30,6 @@ Estudiante de Actuaría interesado en conectar las matemáticas, la estadística
 - SQL and database management.
 - Applications of mathematics in finance and actuarial science.
 - Machine Learning fundamentals.
-
-### GitHub Statistics
-
-\<p align="center">   \<img height="160" src="[https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-readme-stats.vercel.app/api?username=TU_USUARIO\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github)" />   \<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO\&layout=compact\&hide_border=true\&theme=transparent)" /> \</p>
 
 ---
 
