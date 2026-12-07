@@ -2,7 +2,7 @@
 
 ### Actuarial Science Student | Data Science
 
-🎓 Actuarial Science student at the **Universidad Autónoma de Yucatán (UADY)**.
+Actuarial Science student at the **Universidad Autónoma de Yucatán (UADY)**.
 
 I'm interested in combining mathematics, statistics and programming to solve real-world problems through data-driven approaches.
 
@@ -18,7 +18,7 @@ Estudiante de Actuaría interesado en conectar las matemáticas, la estadística
 -  Quantitative Finance
 -  Artificial Intelligence & Machine Learning
 
-### 🛠️ Technologies & Tools | Tecnologías y herramientas
+### Technologies & Tools | Tecnologías y herramientas
 - Python
 - SQL
 - Excel
